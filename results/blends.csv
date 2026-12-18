@@ -1,0 +1,47 @@
+mix,rank,2,3,avg,models
+16,false,0.31187628,0.29978326,0.30583994,ce-full+idf+semantic+local-71@65 joint_contact-full+idf-42@80 net-slim+idf+semantic+local-42@6
+21,false,0.31116697,0.30037353,0.30577932,ce-full+idf+semantic+local-42@65 ce-slim+idf+semantic+local-42@90 ce-full+idf+semantic+local-71@65 net-slim+idf+semantic+local-42@6 net-slim+idf+semantic+local-71@6 joint_contact-full+idf-42@80 joint_contact-full+idf-42@80
+21,true,0.31121992,0.29999032,0.30561456,ce-full+idf+semantic+local-42@65 ce-slim+idf+semantic+local-42@90 ce-full+idf+semantic+local-71@65 net-slim+idf+semantic+local-42@6 net-slim+idf+semantic+local-71@6 joint_contact-full+idf-42@80 joint_contact-full+idf-42@80
+17,false,0.31035089,0.30084729,0.30560708,ce-full+idf+semantic+local-71@65 joint_contact-full+idf-42@80 net-slim+idf+semantic+local-42@6 net-slim+idf+semantic+local-71@6
+16,true,0.31118125,0.29989824,0.30554923,ce-full+idf+semantic+local-71@65 joint_contact-full+idf-42@80 net-slim+idf+semantic+local-42@6
+18,false,0.31058843,0.30045549,0.30553047,ce-full+idf+semantic+local-42@65 ce-full+idf+semantic+local-71@65 joint_contact-full+idf-42@80 net-slim+idf+semantic+local-42@6 net-slim+idf+semantic+local-71@6
+15,false,0.31080093,0.30023146,0.30552508,ce-full+idf+semantic+local-42@65 ce-slim+idf+semantic+local-42@90 joint_contact-full+idf-42@80 net-slim+idf+semantic+local-42@6 ce-full+idf+semantic+local-71@65 net-slim+idf+semantic+local-71@6
+8,true,0.30941244,0.30128307,0.30535459,ce-full+idf+semantic+local-42@65 ce-slim+idf+semantic+local-42@90 net-slim+idf+semantic+local-42@6
+18,true,0.31058964,0.30002748,0.30531744,ce-full+idf+semantic+local-42@65 ce-full+idf+semantic+local-71@65 joint_contact-full+idf-42@80 net-slim+idf+semantic+local-42@6 net-slim+idf+semantic+local-71@6
+9,true,0.31037767,0.30020567,0.30530022,ce-full+idf+semantic+local-42@65 ce-slim+idf+semantic+local-42@90 joint_contact-full+idf-42@80 net-slim+idf+semantic+local-42@6
+9,false,0.30999565,0.30049473,0.30525318,ce-full+idf+semantic+local-42@65 ce-slim+idf+semantic+local-42@90 joint_contact-full+idf-42@80 net-slim+idf+semantic+local-42@6
+10,false,0.31011066,0.30030516,0.30521615,ce-full+idf+semantic+local-42@65 ce-full+idf+semantic+local-71@65 net-slim+idf+semantic+local-42@6
+10,true,0.30931937,0.30087666,0.30510512,ce-full+idf+semantic+local-42@65 ce-full+idf+semantic+local-71@65 net-slim+idf+semantic+local-42@6
+14,true,0.30871427,0.30138379,0.30505519,ce-full+idf+semantic+local-42@65 ce-slim+idf+semantic+local-42@90 net-slim+idf+semantic+local-42@6 ce-full+idf+semantic+local-71@65 net-slim+idf+semantic+local-71@6
+13,false,0.31033212,0.29966009,0.30500508,ce-full+idf+semantic+local-42@65 net-slim+idf+semantic+local-42@6 ce-full+idf+semantic+local-71@65 net-slim+idf+semantic+local-71@6
+12,false,0.31000800,0.29995944,0.30499217,ce-full+idf+semantic+local-42@65 ce-slim+idf+semantic+local-42@90 net-slim+idf+semantic+local-42@6 net-slim+idf+semantic+local-71@6
+20,true,0.30946269,0.30042038,0.30494913,ce-full+idf+semantic+local-71@65 ce-slim+idf+semantic+local-42@90 net-slim+idf+semantic+local-42@6
+11,true,0.30911195,0.30074796,0.30493698,ce-full+idf+semantic+local-42@65 ce-slim+idf+semantic+local-42@90 net-slim+idf+semantic+local-42@6 ce-full+idf+semantic+local-71@65
+14,false,0.30985377,0.29965458,0.30476275,ce-full+idf+semantic+local-42@65 ce-slim+idf+semantic+local-42@90 net-slim+idf+semantic+local-42@6 ce-full+idf+semantic+local-71@65 net-slim+idf+semantic+local-71@6
+7,false,0.31011360,0.29938787,0.30475975,ce-full+idf+semantic+local-42@65 ce-slim+idf+semantic+local-42@90 joint_contact-full+idf-42@80
+15,true,0.30989854,0.29952340,0.30471969,ce-full+idf+semantic+local-42@65 ce-slim+idf+semantic+local-42@90 joint_contact-full+idf-42@80 net-slim+idf+semantic+local-42@6 ce-full+idf+semantic+local-71@65 net-slim+idf+semantic+local-71@6
+17,true,0.30920053,0.30011724,0.30466652,ce-full+idf+semantic+local-71@65 joint_contact-full+idf-42@80 net-slim+idf+semantic+local-42@6 net-slim+idf+semantic+local-71@6
+8,false,0.31004087,0.29924593,0.30465247,ce-full+idf+semantic+local-42@65 ce-slim+idf+semantic+local-42@90 net-slim+idf+semantic+local-42@6
+19,true,0.30809367,0.30115822,0.30463177,ce-full+idf+semantic+local-42@65 ce-slim+idf+semantic+local-42@90 net-slim+idf+semantic+local-42@6 net-slim+idf+semantic+local-42@6
+24,false,0.31049273,0.29866523,0.30458892,ce-full+idf+semantic+local-42@65 ce-slim+idf+semantic+local-42@90 net-slim+idf+semantic+local-42@6 xgb-slim+idf+semantic+local-42@40
+12,true,0.30908815,0.29997539,0.30453943,ce-full+idf+semantic+local-42@65 ce-slim+idf+semantic+local-42@90 net-slim+idf+semantic+local-42@6 net-slim+idf+semantic+local-71@6
+11,false,0.30952003,0.29953618,0.30453650,ce-full+idf+semantic+local-42@65 ce-slim+idf+semantic+local-42@90 net-slim+idf+semantic+local-42@6 ce-full+idf+semantic+local-71@65
+20,false,0.30976611,0.29925046,0.30451712,ce-full+idf+semantic+local-71@65 ce-slim+idf+semantic+local-42@90 net-slim+idf+semantic+local-42@6
+22,true,0.30906751,0.29991033,0.30449662,ce-full+idf+semantic+local-42@65 ce-slim+idf+semantic+local-42@90 net-slim+idf+semantic+local-42@6 catreg-slim+idf+semantic+local-42@65
+19,false,0.30964140,0.29927734,0.30446808,ce-full+idf+semantic+local-42@65 ce-slim+idf+semantic+local-42@90 net-slim+idf+semantic+local-42@6 net-slim+idf+semantic+local-42@6
+7,true,0.31013932,0.29876170,0.30446007,ce-full+idf+semantic+local-42@65 ce-slim+idf+semantic+local-42@90 joint_contact-full+idf-42@80
+22,false,0.30951192,0.29868806,0.30410909,ce-full+idf+semantic+local-42@65 ce-slim+idf+semantic+local-42@90 net-slim+idf+semantic+local-42@6 catreg-slim+idf+semantic+local-42@65
+13,true,0.30840031,0.29976550,0.30409017,ce-full+idf+semantic+local-42@65 net-slim+idf+semantic+local-42@6 ce-full+idf+semantic+local-71@65 net-slim+idf+semantic+local-71@6
+23,true,0.30854360,0.29913787,0.30384864,ce-full+idf+semantic+local-42@65 ce-slim+idf+semantic+local-42@90 net-slim+idf+semantic+local-42@6 cat-slim+idf+semantic+local-42@65
+23,false,0.30920785,0.29831528,0.30377072,ce-full+idf+semantic+local-42@65 ce-slim+idf+semantic+local-42@90 net-slim+idf+semantic+local-42@6 cat-slim+idf+semantic+local-42@65
+24,true,0.30788628,0.29918418,0.30354254,ce-full+idf+semantic+local-42@65 ce-slim+idf+semantic+local-42@90 net-slim+idf+semantic+local-42@6 xgb-slim+idf+semantic+local-42@40
+25,true,0.30837320,0.29842643,0.30340818,ce-full+idf+semantic+local-42@65 ce-slim+idf+semantic+local-42@90 net-slim+idf+semantic+local-42@6 softmax-slim+idf+semantic+local-42@65
+6,true,0.30862402,0.29788955,0.30326581,ce-full+idf+semantic+local-42@65 ce-slim+idf+semantic+local-42@90
+25,false,0.30878090,0.29762163,0.30321065,ce-full+idf+semantic+local-42@65 ce-slim+idf+semantic+local-42@90 net-slim+idf+semantic+local-42@6 softmax-slim+idf+semantic+local-42@65
+6,false,0.30869831,0.29748787,0.30310251,ce-full+idf+semantic+local-42@65 ce-slim+idf+semantic+local-42@90
+4,false,0.30904199,0.29636896,0.30271613,ce-full+idf+semantic+local-71@65
+3,false,0.30714379,0.29690536,0.30203318,net-slim+idf+semantic+local-42@6
+0,false,0.30681948,0.29654756,0.30169215,ce-full+idf+semantic+local-42@65
+1,false,0.30797268,0.29519016,0.30159216,ce-slim+idf+semantic+local-42@90
+5,false,0.30658370,0.29648512,0.30154290,net-slim+idf+semantic+local-71@6
+2,false,0.30735005,0.29371284,0.30054291,joint_contact-full+idf-42@80

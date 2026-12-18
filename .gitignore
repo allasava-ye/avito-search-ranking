@@ -1,0 +1,14 @@
+.venv/
+.cache/
+__pycache__/
+*.pyc
+.DS_Store
+*.zip
+*.csv.gz
+/result/
+/result-*/
+submission*
+catboost_info/
+*.parquet
+*.npy
+*.npz
