@@ -18,18 +18,24 @@
 
 ещё стал [различать сам товар, аксессуары и комплекты](ranking/variants.py). добавил [две нейросети](ranking/network.py), каждую обучил три раза с разными начальными весами. на 18 293 выдачах локальной проверки ndcg@10 вырос с **0,31028 до 0,31354**. [сравнение по дням](results/selection.md).
 
+с третьей версией на stepik вышло **0,30782514**.
+
+в четвёртой версии занялся теми объявлениями, которые остались за пределами десятки. сначала [пробую до трёх замен](final_rank/selection/choose.py), затем [сравниваю близкие по цене и описанию варианты](final_rank/groups/within.py). в конце [ещё раз проверяю места с 11-го по 20-е](final_rank/replacement.py). если поднимаю одно объявление, тут же выбираю, какое убрать.
+
+на тех же 18 293 выдачах получилось **0,31776**. [разбор по дням](results/selection.md#как-менял-первую-десятку).
+
 ## Запуск
 
-запускал на python 3.12. [version3.py](version3.py) ищет архив `DS Bootcamp Classic ML + LLM 27w1.zip` в `~/Downloads`. если архив лежит в другом месте, путь можно передать через `--archive`.
+запускал на python 3.12. [version4.py](version4.py) ищет архив `DS Bootcamp Classic ML + LLM 27w1.zip` в `~/Downloads`. если архив лежит в другом месте, путь можно передать через `--archive`.
 
 ```bash
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
-.venv/bin/python version3.py
+.venv/bin/python version4.py --check
 ```
 
-при первом запуске скачаются веса e5 и мультиязычного [кросс-энкодера](https://huggingface.co/cross-encoder/mmarco-mMiniLMv2-L12-H384-v1). в `result-step3/` появятся `submission.csv` и `submission-top10.txt`. если папка уже есть, к имени добавится номер.
+при первом запуске скачаются веса e5 и мультиязычного [кросс-энкодера](https://huggingface.co/cross-encoder/mmarco-mMiniLMv2-L12-H384-v1). в `result-final/` появятся `submission.csv` и `submission-top10.txt`. если папка уже есть, к имени добавится номер.
 
-чтобы заодно сравнить вторую и третью версии по дням, добавь `--check`. результаты сохранятся в [results/v3.csv](results/v3.csv). при повторном запуске на том же архиве `--cached` позволяет использовать готовые признаки и прогнозы.
+с флагом `--check` получишь ещё и [сравнение по дням](results/v4.csv). для повторного запуска на том же архиве добавь `--cached`.
 
-первые две версии можно запустить через [pipeline.py](pipeline.py) и [version2.py](version2.py).
+предыдущие версии можно запустить через [pipeline.py](pipeline.py), [version2.py](version2.py) и [version3.py](version3.py).
