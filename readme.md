@@ -24,18 +24,24 @@
 
 на тех же 18 293 выдачах получилось **0,31776**. [разбор по дням](results/selection.md#как-менял-первую-десятку).
 
+с четвёртой версией на stepik получилось **0,31022483**.
+
+в пятой версии перестал ограничиваться заменами внутри готовой десятки. теперь [заново сортирую все объявления](repeat_rank/rank21.py). если объявление встретилось несколько раз за день, смотрю, как менялся pctr и какие карточки показывали рядом. если повторов нет, оставляю порядок [базовой модели](repeat_rank/prior/stage14.py).
+
+на четвёртом дне получилось **0,397289**. когда сократил число выдач до размеров тестовых дней и пересчитал повторы, вышло **0,353859**. [почему такая разница](results/selection.md#что-дают-повторные-показы).
+
 ## Запуск
 
-запускал на python 3.12. [version4.py](version4.py) ищет архив `DS Bootcamp Classic ML + LLM 27w1.zip` в `~/Downloads`. если архив лежит в другом месте, путь можно передать через `--archive`.
+запускал на python 3.12. [version5.py](version5.py) ищет архив `DS Bootcamp Classic ML + LLM 27w1.zip` в `~/Downloads`. если архив лежит в другом месте, путь можно передать через `--archive`.
 
 ```bash
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
-.venv/bin/python version4.py --check
+.venv/bin/python version5.py
 ```
 
-при первом запуске скачаются веса e5 и мультиязычного [кросс-энкодера](https://huggingface.co/cross-encoder/mmarco-mMiniLMv2-L12-H384-v1). в `result-final/` появятся `submission.csv` и `submission-top10.txt`. если папка уже есть, к имени добавится номер.
+при первом запуске скачаются веса e5 и мультиязычного [кросс-энкодера](https://huggingface.co/cross-encoder/mmarco-mMiniLMv2-L12-H384-v1). в `result-repeat/` появятся `submission.csv` и `submission-top10.txt`. если папка уже есть, к имени добавится номер.
 
-с флагом `--check` получишь ещё и [сравнение по дням](results/v4.csv). для повторного запуска на том же архиве добавь `--cached`.
+флаг `--check` добавляет проверку на четвёртом дне и 420 подвыборках. подробные результаты лежат в `.cache/twentyfirst/full.csv` и `.cache/twentyfirst/samples.csv`. для повторного запуска после обучения на том же архиве добавь `--cached`.
 
-предыдущие версии можно запустить через [pipeline.py](pipeline.py), [version2.py](version2.py) и [version3.py](version3.py).
+предыдущие версии можно запустить через [pipeline.py](pipeline.py), [version2.py](version2.py), [version3.py](version3.py) и [version4.py](version4.py).
