@@ -21,7 +21,7 @@ def catalog(d):
 def init():
     return learn(),fit(),fit_risk(),fit_intent(),repeats(2)
 
-def build(d,models,series=()):
+def build(d,models,series=(),sampler=masks):
     model,mods,risk,intent,predictor=models
     y,n,t,c,b,m=catalog(d)
     f=fields(d,n)
@@ -64,7 +64,7 @@ def build(d,models,series=()):
     one(np.ones(len(data[0]),bool),'full')
     print(d,'full',flush=True)
     for seed,cycles in series:
-        for i,mask in enumerate(masks(data,seed,cycles)):
+        for i,mask in enumerate(sampler(data,seed,cycles)):
             one(mask,f'{seed}_{i}')
             if i%15==14:
                 print(d,seed,i+1,flush=True)
